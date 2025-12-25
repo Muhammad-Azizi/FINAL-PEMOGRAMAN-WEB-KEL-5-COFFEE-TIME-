@@ -1,0 +1,21 @@
+body {
+    background: linear-gradient(135deg, #1f1c18, #8e793e);
+    min-height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.bg-coffee {
+    background: linear-gradient(90deg, #6f4e37, #c19a6b);
+}
+
+.card {
+    border-radius: 14px;
+}
+
+.table tbody tr:hover {
+    background-color: #f8f9fa;
+}
+
+.btn {
+    border-radius: 8px;
+}
